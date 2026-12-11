@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verde Campo Youth Foundation</title>
+  <meta name="description" content="Verde Campo Youth Foundation supports children and young people in Zambia through football, education, mentorship, discipleship and community development.">
+
+  <style>
+    :root {
+      --green: #176b43;
+      --dark-green: #10452d;
+      --gold: #f0b429;
+      --light: #f5f8f5;
+      --dark: #202820;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      color: var(--dark);
+      background: var(--white);
+    }
+
+    header {
+      background: var(--dark-green);
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      background: linear-gradient(120deg, rgba(16,69,45,.94), rgba(23,107,67,.82));
+      color: white;
+      padding: 100px 7%;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 750px;
+      margin: 0 auto 28px;
+      font-size: 1.15rem;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: #172116;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 5px;
+    }
+
+    .button:hover {
+      background: white;
+    }
+
+    section {
+      padding: 70px 7%;
+    }
+
+    section h2 {
+      color: var(--green);
+      font-size: 2rem;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .intro {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .light-section {
+      background: var(--light);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      margin-top: 35px;
+    }
+
+    .card {
+      background: white;
+      padding: 28px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,.07);
+    }
+
+    .card h3 {
+      color: var(--green);
+      margin-bottom: 12px;
+    }
+
+    .impact {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      text-align: center;
+      margin-top: 35px;
+    }
+
+    .impact-item {
+      background: var(--dark-green);
+      color: white;
+      padding: 30px 15px;
+      border-radius: 10px;
+    }
+
+    .impact-item strong {
+      display: block;
+      color: var(--gold);
+      font-size: 2.4rem;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    footer {
+      background: #102e20;
+      color: white;
+      text-align: center;
+      padding: 25px 7%;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      .hero {
+        padding: 70px 6%;
+      }
+
+      section {
+        padding: 50px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Verde Campo Youth Foundation</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#impact">Our Impact</a>
+      <a href="#involved">Get Involved</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <h1>Building Hope.<br>Developing Young People.</h1>
+      <p>
+        We believe every child and young person deserves an opportunity
+        to learn, grow, discover their potential and build a better future.
+        Through football, education, mentorship and community support,
+        we work to make a positive difference.
+      </p>
+      <a class="button" href="#programs">Discover Our Programs</a>
+      <a class="button" href="#involved">Join Our Mission</a>
+    </section>
+
+    <section id="about">
+      <div class="intro">
+        <h2>Who We Are</h2>
+        <p>
+          Verde Campo Youth Foundation Limited is a youth-focused
+          organisation in Zambia committed to supporting children and
+          young people through opportunities that encourage personal
+          growth, education, discipline, leadership and community involvement.
+        </p>
+        <p>
+          Since our registration on 13 August 2020, we have continued
+          working with young people and communities through sports,
+          mentorship, education and discipleship. We believe that when
+          young people are supported and encouraged, they can make
+          meaningful contributions to their families and society.
+        </p>
+      </div>
+    </section>
+
+    <section class="light-section" id="programs">
+      <h2>Our Programs</h2>
+      <p class="intro">
+        We use different activities to help young people develop their
+        skills, confidence, values and opportunities.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>⚽ Football and Sports</h3>
+          <p>
+            We use football and sports to encourage teamwork, discipline,
+            healthy living, confidence and positive relationships among
+            children and young people.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>📚 Education</h3>
+          <p>
+            We value education and work to support young people in their
+            learning journeys, including helping students pursue
+            opportunities for further education.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>🤝 Mentorship</h3>
+          <p>
+            We encourage young people through guidance, positive role
+            models and conversations that help them make responsible
+            decisions and prepare for their future.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>🌱 Discipleship</h3>
+          <p>
+            We provide opportunities for spiritual growth, values,
+            compassion, service and positive community relationships.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>❤️ Community Support</h3>
+          <p>
+            We respond to community needs where our resources allow,
+            including welfare assistance and feeding support for
+            children and young people facing difficulties.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="impact">
+      <h2>Our Impact</h2>
+      <p class="intro">
+        Our work is centred on people and the opportunities we can help
+        create for children and young people.
+      </p>
+
+      <div class="impact">
+        <div class="impact-item">
+          <strong>200</strong>
+          Children and young people engaged
+        </div>
+
+        <div class="impact-item">
+          <strong>7</strong>
+          University students sponsored
+        </div>
+
+        <div class="impact-item">
+          <strong>2020</strong>
+          Foundation registered
+        </div>
+      </div>
+    </section>
+
+    <section class="light-section" id="involved">
+      <div class="intro">
+        <h2>Be Part of the Change</h2>
+        <p>
+          Supporting young people is a shared responsibility. You can
+          contribute to our work by volunteering, partnering with us,
+          supporting our programs or helping create opportunities for
+          children and youth.
+        </p>
+        <p>
+          Together, we can encourage young people to believe in their
+          potential and work towards a brighter future.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact Us</h2>
+      <p>
+        We welcome individuals, organisations and partners who share
+        our commitment to children and young people.
+      </p>
+      <p style="margin-top: 15px;">
+        <strong>Verde Campo Youth Foundation Limited</strong><br>
+        Zambia
+      </p>
+      <p style="margin-top: 15px;">
+        To get involved, please contact our organisation directly.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><strong>Verde Campo Youth Foundation Limited</strong></p>
+    <p>Building hope and opportunities for children and young people.</p>
+    <p>&copy; 2026 Verde Campo Youth Foundation. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
